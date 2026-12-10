@@ -9497,6 +9497,20 @@
         "binary-search-tree",
         "binary-tree"
       ]
+    },
+    {
+      "problem_id": "392",
+      "title": "Is Subsequence",
+      "slug": "is-subsequence",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Unclassified",
+      "file_path": "leetcode/Java/392-Is-Subsequence.java",
+      "code_hash": "a30ee8528b252c72ae341c3a9c29b33812466ad822c4238e0f943b0c1397a755",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata has not yet been resolved.",
+      "topic_tags": []
     }
   ]
 }

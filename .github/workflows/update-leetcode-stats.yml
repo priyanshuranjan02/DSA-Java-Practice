@@ -1,12 +1,25 @@
-name: Update LeetCode Statistics
+name: Update LeetCode Repository
 
 on:
   schedule:
     - cron: "0 0 * * *"
+
   workflow_dispatch:
+
+  push:
+    branches:
+      - main
+    paths:
+      - "leetcode/Java/**"
+      - "leetcode/CPP/**"
+      - "leetcode/MySQL/**"
 
 permissions:
   contents: write
+
+concurrency:
+  group: leetcode-repository-sync
+  cancel-in-progress: false
 
 jobs:
   update-stats:
@@ -21,15 +34,23 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Synchronize repository metadata
+        run: python scripts/sync_leetcode_repository.py
+
       - name: Fetch LeetCode statistics
         run: python scripts/update_leetcode_stats.py
 
-      - name: Commit updated README
+      - name: Commit updated repository metadata
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md assets/leetcode-dashboard.svg
+
+          git add README.md
+          git add assets/leetcode-dashboard.svg
+          git add leetcode/manifest.json
+          git add leetcode/summary.json
+
           git diff --cached --quiet || (
-            git commit -m "chore: update live LeetCode statistics"
+            git commit -m "chore: sync LeetCode repository metadata"
             git push
           )
