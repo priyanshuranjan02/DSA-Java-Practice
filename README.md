@@ -4,17 +4,10 @@ A collection of **468 LeetCode solutions** preserved in their original accepted 
 
 ## Live LeetCode Progress
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-priyanshuranjan02-orange?logo=leetcode)](https://leetcode.com/u/priyanshuranjan02/)
+[![LeetCode](YOUR_LEETCODE_BADGE)](YOUR_LEETCODE_PROFILE)
 
 <!-- LEETCODE_STATS:START -->
 ![LeetCode Dashboard](assets/leetcode-dashboard.svg)
-
-| Metric | Solved |
-|---|---:|
-| **Total** | **471** |
-| Easy | 130 |
-| Medium | 283 |
-| Hard | 58 |
 <!-- LEETCODE_STATS:END -->
 
 ## Repository contents
