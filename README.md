@@ -2,6 +2,15 @@
 
 A collection of **468 LeetCode solutions** preserved in their original accepted languages and organized for topic-based revision, interview preparation, and progress tracking.
 
+## Live LeetCode Progress
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-priyanshuranjan02-orange?logo=leetcode)](https://leetcode.com/u/priyanshuranjan02/)
+
+<!-- LEETCODE_STATS:START -->
+Stats are being initialized. The GitHub Actions workflow will update this section automatically.
+
+<!-- LEETCODE_STATS:END -->
+
 ## Language breakdown
 
 | Language | Solutions |
