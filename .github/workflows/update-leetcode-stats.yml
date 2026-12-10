@@ -26,8 +26,11 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout repository
+      - name: Checkout latest main
         uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -50,7 +53,32 @@ jobs:
           git add leetcode/manifest.json
           git add leetcode/summary.json
 
-          git diff --cached --quiet || (
-            git commit -m "chore: sync LeetCode repository metadata"
-            git push
-          )
+          if git diff --cached --quiet; then
+            echo "No metadata changes to commit."
+            exit 0
+          fi
+
+          git commit -m "chore: sync LeetCode repository metadata"
+
+          for attempt in 1 2 3 4 5; do
+            echo "Push attempt $attempt"
+
+            git fetch origin main
+
+            if ! git rebase origin/main; then
+              git rebase --abort || true
+              echo "Rebase failed. Manual investigation required."
+              exit 1
+            fi
+
+            if git push origin HEAD:main; then
+              echo "Metadata successfully pushed."
+              exit 0
+            fi
+
+            echo "Push rejected. Retrying..."
+            sleep 2
+          done
+
+          echo "Push failed after 5 attempts."
+          exit 1
