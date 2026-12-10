@@ -183,6 +183,7 @@ def generate_dashboard(stats):
     DASHBOARD.write_text(svg, encoding="utf-8")
 
 
+
 def update_readme(stats):
     content = README.read_text(encoding="utf-8")
 
@@ -195,15 +196,8 @@ def update_readme(stats):
     if content.index(start) > content.index(end):
         raise RuntimeError("README statistics markers are in the wrong order.")
 
-    updated = f"""<!-- LEETCODE_STATS:START -->
+    updated = """<!-- LEETCODE_STATS:START -->
 ![LeetCode Dashboard](assets/leetcode-dashboard.svg)
-
-| Metric | Solved |
-|---|---:|
-| **Total** | **{stats['All']}** |
-| Easy | {stats['Easy']} |
-| Medium | {stats['Medium']} |
-| Hard | {stats['Hard']} |
 <!-- LEETCODE_STATS:END -->"""
 
     before, remainder = content.split(start, 1)

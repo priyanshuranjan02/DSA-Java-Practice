@@ -1,19 +1,12 @@
 # DSA Practice — Java, C++ & MySQL
 
-A collection of **468 LeetCode solutions** preserved in their original accepted languages and organized for topic-based revision, interview preparation, and progress tracking.
+A collection of **471 LeetCode solutions** preserved in their original accepted languages and organized for topic-based revision, interview preparation, and progress tracking.
 
 ## Live LeetCode Progress
 [![LeetCode](https://img.shields.io/badge/LeetCode-priyanshuranjan02-orange?logo=leetcode)](https://leetcode.com/u/priyanshuranjan02/)
 
 <!-- LEETCODE_STATS:START -->
 ![LeetCode Dashboard](assets/leetcode-dashboard.svg)
-
-| Metric | Solved |
-|---|---:|
-| **Total** | **471** |
-| Easy | 130 |
-| Medium | 283 |
-| Hard | 58 |
 <!-- LEETCODE_STATS:END -->
 
 ## Repository contents
