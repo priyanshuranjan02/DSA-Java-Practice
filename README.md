@@ -7,14 +7,14 @@ A collection of **468 LeetCode solutions** preserved in their original accepted 
 [![LeetCode](https://img.shields.io/badge/LeetCode-priyanshuranjan02-orange?logo=leetcode)](https://leetcode.com/u/priyanshuranjan02/)
 
 <!-- LEETCODE_STATS:START -->
+![LeetCode Dashboard](assets/leetcode-dashboard.svg)
+
 | Metric | Solved |
 |---|---:|
-| **Total** | **470** |
-| Easy | 129 |
+| **Total** | **471** |
+| Easy | 130 |
 | Medium | 283 |
 | Hard | 58 |
-
-_Last updated: 2026-12-10 15:39 UTC_
 <!-- LEETCODE_STATS:END -->
 
 ## Language breakdown
