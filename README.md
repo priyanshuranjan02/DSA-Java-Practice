@@ -3,8 +3,7 @@
 A collection of **468 LeetCode solutions** preserved in their original accepted languages and organized for topic-based revision, interview preparation, and progress tracking.
 
 ## Live LeetCode Progress
-
-[![LeetCode](YOUR_LEETCODE_BADGE)](YOUR_LEETCODE_PROFILE)
+[![LeetCode](https://img.shields.io/badge/LeetCode-priyanshuranjan02-orange?logo=leetcode)](https://leetcode.com/u/priyanshuranjan02/)
 
 <!-- LEETCODE_STATS:START -->
 ![LeetCode Dashboard](assets/leetcode-dashboard.svg)
