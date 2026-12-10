@@ -9505,12 +9505,16 @@
       "submission_id": "",
       "language": "java",
       "submission_timestamp": "",
-      "category": "Unclassified",
+      "category": "Two Pointers",
       "file_path": "leetcode/Java/392-Is-Subsequence.java",
       "code_hash": "a30ee8528b252c72ae341c3a9c29b33812466ad822c4238e0f943b0c1397a755",
       "retrieval_status": "tracked_by_repository_sync",
-      "detail": "Automatically registered from a LeetPush directory. Topic metadata has not yet been resolved.",
-      "topic_tags": []
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "two-pointers",
+        "string",
+        "dynamic-programming"
+      ]
     }
   ]
 }
