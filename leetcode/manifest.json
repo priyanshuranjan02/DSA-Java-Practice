@@ -9515,6 +9515,23 @@
         "string",
         "dynamic-programming"
       ]
+    },
+    {
+      "problem_id": "393",
+      "title": "Utf 8 Validation",
+      "slug": "utf-8-validation",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Arrays & Strings",
+      "file_path": "leetcode/Java/393-UTF-8-Validation.java",
+      "code_hash": "c3e33b082e550461adbfb3be417e826c2973691204b5f7ea31adf3ec377b257f",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "array",
+        "bit-manipulation"
+      ]
     }
   ]
 }

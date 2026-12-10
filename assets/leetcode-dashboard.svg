@@ -53,7 +53,7 @@
           rx="14" fill="#222C3D"/>
 
     <text x="75" y="146" class="small">TOTAL PROBLEMS SOLVED</text>
-    <text x="75" y="190" class="metric">471</text>
+    <text x="75" y="190" class="metric">472</text>
 
     <line x1="475" y1="130" x2="475" y2="188"
           stroke="#465165"/>
@@ -62,27 +62,27 @@
     <text x="515" y="180"
           font-family="Arial" font-size="23"
           font-weight="bold" fill="#FBBF24">Medium</text>
-    <text x="515" y="197" class="small">283 solved</text>
+    <text x="515" y="197" class="small">284 solved</text>
 
     <text x="80" y="225" class="small">DIFFICULTY DISTRIBUTION</text>
 
     
         <text x="80" y="245" class="label">Easy</text>
         <text x="820" y="245" text-anchor="end" class="value">
-            130 · 27.6%
+            130 · 27.5%
         </text>
         <rect x="80" y="259" width="740" height="13"
               rx="6.5" fill="#30394A"/>
-        <rect x="80" y="259" width="182.17" height="13"
+        <rect x="80" y="259" width="181.78" height="13"
               rx="6.5" fill="#22C55E"/>
         
         <text x="80" y="307" class="label">Medium</text>
         <text x="820" y="307" text-anchor="end" class="value">
-            283 · 60.1%
+            284 · 60.2%
         </text>
         <rect x="80" y="321" width="740" height="13"
               rx="6.5" fill="#30394A"/>
-        <rect x="80" y="321" width="396.56" height="13"
+        <rect x="80" y="321" width="397.12" height="13"
               rx="6.5" fill="#F59E0B"/>
         
         <text x="80" y="369" class="label">Hard</text>
@@ -91,7 +91,7 @@
         </text>
         <rect x="80" y="383" width="740" height="13"
               rx="6.5" fill="#30394A"/>
-        <rect x="80" y="383" width="81.27" height="13"
+        <rect x="80" y="383" width="81.10" height="13"
               rx="6.5" fill="#F43F5E"/>
         
 
@@ -102,7 +102,7 @@
         Updated automatically via GitHub Actions
     </text>
     <text x="852" y="476" text-anchor="end" class="small">
-        10 Dec 2026 · 17:36 UTC
+        10 Dec 2026 · 18:17 UTC
     </text>
     </svg>
     
