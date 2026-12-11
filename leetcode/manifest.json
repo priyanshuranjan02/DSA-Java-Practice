@@ -9567,6 +9567,25 @@
         "stack",
         "recursion"
       ]
+    },
+    {
+      "problem_id": "395",
+      "title": "Longest Substring With At Least K Repeating Characters",
+      "slug": "longest-substring-with-at-least-k-repeating-characters",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Sliding Window",
+      "file_path": "leetcode/Java/395-Longest-Substring-with-At-Least-K-Repeating-Characters.java",
+      "code_hash": "6a3cd4fabc98e12175eb4fb21efdfbf6ed3647645fe24a3124630fd9f0b671aa",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "hash-table",
+        "string",
+        "divide-and-conquer",
+        "sliding-window"
+      ]
     }
   ]
 }
