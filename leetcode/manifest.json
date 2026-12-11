@@ -9549,6 +9549,24 @@
         "two-pointers",
         "string"
       ]
+    },
+    {
+      "problem_id": "394",
+      "title": "Decode String",
+      "slug": "decode-string",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Stack & Queue",
+      "file_path": "leetcode/Java/394-Decode-String.java",
+      "code_hash": "99a73001dd31d5c7dea689c94e32fa83d6ba2f811cfbba0f32aa7238446b452d",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "string",
+        "stack",
+        "recursion"
+      ]
     }
   ]
 }
