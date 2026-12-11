@@ -9532,6 +9532,23 @@
         "array",
         "bit-manipulation"
       ]
+    },
+    {
+      "problem_id": "3983",
+      "title": "Subsequence After One Replacement",
+      "slug": "subsequence-after-one-replacement",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Two Pointers",
+      "file_path": "leetcode/Java/3983-Subsequence-After-One-Replacement.java",
+      "code_hash": "01a940cf1f97b9aeee06b5119e8831494be9d07109ace53153b0aa40975fe480",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "two-pointers",
+        "string"
+      ]
     }
   ]
 }
