@@ -9605,6 +9605,24 @@
         "greedy",
         "sorting"
       ]
+    },
+    {
+      "problem_id": "396",
+      "title": "Rotate Function",
+      "slug": "rotate-function",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Dynamic Programming",
+      "file_path": "leetcode/Java/396-Rotate-Function.java",
+      "code_hash": "4c708a3a4d997e8023a3141d8891bf57782a32a0afd251fa7740e681bc30c8e4",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "array",
+        "math",
+        "dynamic-programming"
+      ]
     }
   ]
 }
