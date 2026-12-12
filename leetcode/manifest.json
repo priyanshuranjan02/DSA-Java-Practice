@@ -9586,6 +9586,25 @@
         "divide-and-conquer",
         "sliding-window"
       ]
+    },
+    {
+      "problem_id": "3732",
+      "title": "Maximum Product Of Three Elements After One Replacement",
+      "slug": "maximum-product-of-three-elements-after-one-replacement",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Greedy",
+      "file_path": "leetcode/Java/3732-Maximum-Product-of-Three-Elements-After-One-Replacement.java",
+      "code_hash": "147cca7469dfe73ad624b60443caecc293d26fb7020fd4f00bb246bdb00e093b",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "array",
+        "math",
+        "greedy",
+        "sorting"
+      ]
     }
   ]
 }
