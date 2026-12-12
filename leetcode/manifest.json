@@ -9623,6 +9623,25 @@
         "math",
         "dynamic-programming"
       ]
+    },
+    {
+      "problem_id": "397",
+      "title": "Integer Replacement",
+      "slug": "integer-replacement",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Dynamic Programming",
+      "file_path": "leetcode/Java/397-Integer-Replacement.java",
+      "code_hash": "33c0472ceb3beefc4b5d256531d54d39fe1f283764c2e22a5041e30a478973ac",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "dynamic-programming",
+        "greedy",
+        "bit-manipulation",
+        "memoization"
+      ]
     }
   ]
 }
