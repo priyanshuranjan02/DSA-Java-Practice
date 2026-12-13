@@ -9658,6 +9658,25 @@
       "topic_tags": [
         "string"
       ]
+    },
+    {
+      "problem_id": "398",
+      "title": "Random Pick Index",
+      "slug": "random-pick-index",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Hashing",
+      "file_path": "leetcode/Java/398-Random-Pick-Index.java",
+      "code_hash": "843f670c18a4077a854229fedbdaeefe7fd22bf53b113113a6dd0eadd67c1708",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "hash-table",
+        "math",
+        "reservoir-sampling",
+        "randomized"
+      ]
     }
   ]
 }
