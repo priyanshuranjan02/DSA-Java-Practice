@@ -9642,6 +9642,22 @@
         "bit-manipulation",
         "memoization"
       ]
+    },
+    {
+      "problem_id": "1844",
+      "title": "Replace All Digits With Characters",
+      "slug": "replace-all-digits-with-characters",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Arrays & Strings",
+      "file_path": "leetcode/Java/1844-Replace-All-Digits-with-Characters.java",
+      "code_hash": "d4e000f63733cc577556345d909da6bf994e79b38b564bb654224b9eb927ca58",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "string"
+      ]
     }
   ]
 }
