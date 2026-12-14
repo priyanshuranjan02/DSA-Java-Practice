@@ -9695,6 +9695,30 @@
         "dynamic-programming",
         "matrix"
       ]
+    },
+    {
+      "problem_id": "399",
+      "title": "Evaluate Division",
+      "slug": "evaluate-division",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Graphs",
+      "file_path": "leetcode/Java/399-Evaluate-Division.java",
+      "code_hash": "73b385fabb3c136f3d57c798b96d6964bb282deef7ed38c619f3211f5c40d654",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "array",
+        "string",
+        "depth-first-search",
+        "breadth-first-search",
+        "union-find",
+        "graph",
+        "shortest-path",
+        "bellman-ford-algorithm",
+        "floyd-warshall-algorithm"
+      ]
     }
   ]
 }
