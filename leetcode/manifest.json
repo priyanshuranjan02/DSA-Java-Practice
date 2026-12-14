@@ -9677,6 +9677,24 @@
         "reservoir-sampling",
         "randomized"
       ]
+    },
+    {
+      "problem_id": "2088",
+      "title": "Count Fertile Pyramids In A Land",
+      "slug": "count-fertile-pyramids-in-a-land",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Dynamic Programming",
+      "file_path": "leetcode/Java/2088-Count-Fertile-Pyramids-in-a-Land.java",
+      "code_hash": "ec0caa138ae1d74516252142eb53855f15efda58ae0602feb54a3a9833056256",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "array",
+        "dynamic-programming",
+        "matrix"
+      ]
     }
   ]
 }
