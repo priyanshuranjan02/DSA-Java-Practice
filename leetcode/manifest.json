@@ -9719,6 +9719,25 @@
         "bellman-ford-algorithm",
         "floyd-warshall-algorithm"
       ]
+    },
+    {
+      "problem_id": "1992",
+      "title": "Find All Groups Of Farmland",
+      "slug": "find-all-groups-of-farmland",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Graphs",
+      "file_path": "leetcode/Java/1992-Find-All-Groups-of-Farmland.java",
+      "code_hash": "71d782254c6a199aa1ab608137c1336449ec2373b28f0c486b0e61505ff14693",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "array",
+        "depth-first-search",
+        "breadth-first-search",
+        "matrix"
+      ]
     }
   ]
 }
