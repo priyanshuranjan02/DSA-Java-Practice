@@ -9738,6 +9738,23 @@
         "breadth-first-search",
         "matrix"
       ]
+    },
+    {
+      "problem_id": "400",
+      "title": "Nth Digit",
+      "slug": "nth-digit",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Binary Search",
+      "file_path": "leetcode/Java/400-Nth-Digit.java",
+      "code_hash": "c3c2f433cae757cc2fd050f0a5a025e2c11f6f02ed8b8d198f43dcd34e5c05a2",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "math",
+        "binary-search"
+      ]
     }
   ]
 }
