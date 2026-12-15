@@ -9755,6 +9755,23 @@
         "math",
         "binary-search"
       ]
+    },
+    {
+      "problem_id": "401",
+      "title": "Binary Watch",
+      "slug": "binary-watch",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Recursion & Backtracking",
+      "file_path": "leetcode/Java/401-Binary-Watch.java",
+      "code_hash": "22d0d81ac8b35c86211b691fcae0be1004ed1e8764d11acab00039ca17b82913",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "backtracking",
+        "bit-manipulation"
+      ]
     }
   ]
 }
