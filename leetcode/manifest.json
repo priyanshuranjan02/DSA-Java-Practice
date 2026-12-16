@@ -9772,6 +9772,23 @@
         "backtracking",
         "bit-manipulation"
       ]
+    },
+    {
+      "problem_id": "3738",
+      "title": "Longest Non Decreasing Subarray After Replacing At Most One Element",
+      "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Dynamic Programming",
+      "file_path": "leetcode/Java/3738-Longest-Non-Decreasing-Subarray-After-Replacing-at-Most-One-Element.java",
+      "code_hash": "be842ea860d2ab39929d1ff7b764a8537a55955afa1e493e6a1afbcf7c348d33",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "array",
+        "dynamic-programming"
+      ]
     }
   ]
 }
