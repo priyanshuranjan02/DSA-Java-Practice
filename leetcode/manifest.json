@@ -9789,6 +9789,25 @@
         "array",
         "dynamic-programming"
       ]
+    },
+    {
+      "problem_id": "402",
+      "title": "Remove K Digits",
+      "slug": "remove-k-digits",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Stack & Queue",
+      "file_path": "leetcode/Java/402-Remove-K-Digits.java",
+      "code_hash": "2a9afa94baf25e3407ca7d58b01d2b518c3e74ebdbc88b8f0e0f99c6ff8233b2",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "string",
+        "stack",
+        "greedy",
+        "monotonic-stack"
+      ]
     }
   ]
 }
