@@ -9808,6 +9808,25 @@
         "greedy",
         "monotonic-stack"
       ]
+    },
+    {
+      "problem_id": "404",
+      "title": "Sum Of Left Leaves",
+      "slug": "sum-of-left-leaves",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Trees & BST",
+      "file_path": "leetcode/Java/404-Sum-of-Left-Leaves.java",
+      "code_hash": "7d735143809f280c7fc0eb0421cba14e3f2f09aa9c084edee63f3d91ccb38947",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "tree",
+        "depth-first-search",
+        "breadth-first-search",
+        "binary-tree"
+      ]
     }
   ]
 }
