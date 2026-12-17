@@ -9827,6 +9827,23 @@
         "breadth-first-search",
         "binary-tree"
       ]
+    },
+    {
+      "problem_id": "3872",
+      "title": "Longest Arithmetic Sequence After Changing At Most One Element",
+      "slug": "longest-arithmetic-sequence-after-changing-at-most-one-element",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Arrays & Strings",
+      "file_path": "leetcode/Java/3872-Longest-Arithmetic-Sequence-After-Changing-At-Most-One-Element.java",
+      "code_hash": "9a593724cc416d56322be53c039c5fd81806a7c5495fc13202a8de9c03586b65",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "array",
+        "enumeration"
+      ]
     }
   ]
 }
