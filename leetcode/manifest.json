@@ -9844,6 +9844,24 @@
         "array",
         "enumeration"
       ]
+    },
+    {
+      "problem_id": "405",
+      "title": "Convert A Number To Hexadecimal",
+      "slug": "convert-a-number-to-hexadecimal",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Arrays & Strings",
+      "file_path": "leetcode/Java/405-Convert-a-Number-to-Hexadecimal.java",
+      "code_hash": "60dfaa3c6c9e65d806366d209ed011161e4548516e66f00e3dbb6b8af1c70586",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "math",
+        "string",
+        "bit-manipulation"
+      ]
     }
   ]
 }
