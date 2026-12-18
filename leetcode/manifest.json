@@ -9862,6 +9862,25 @@
         "string",
         "bit-manipulation"
       ]
+    },
+    {
+      "problem_id": "3500",
+      "title": "Minimum Cost To Divide Array Into Subarrays",
+      "slug": "minimum-cost-to-divide-array-into-subarrays",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Dynamic Programming",
+      "file_path": "leetcode/Java/3500-Minimum-Cost-to-Divide-Array-Into-Subarrays.java",
+      "code_hash": "b0a5aad64abd1704fbb13e20c1398af9b735060a5931629801d58737015aa2d9",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "array",
+        "dynamic-programming",
+        "prefix-sum",
+        "li-chao-tree"
+      ]
     }
   ]
 }
