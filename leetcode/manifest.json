@@ -9899,6 +9899,24 @@
         "two-pointers",
         "string"
       ]
+    },
+    {
+      "problem_id": "409",
+      "title": "Longest Palindrome",
+      "slug": "longest-palindrome",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Hashing",
+      "file_path": "leetcode/Java/409-Longest-Palindrome.java",
+      "code_hash": "5fdd27e3f1238f5daab3b03cabcb3d4ff2bbcea5d5c5eb328a7f84a4a00d1056",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "hash-table",
+        "string",
+        "greedy"
+      ]
     }
   ]
 }
