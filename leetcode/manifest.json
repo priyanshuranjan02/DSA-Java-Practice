@@ -9917,6 +9917,24 @@
         "string",
         "greedy"
       ]
+    },
+    {
+      "problem_id": "412",
+      "title": "Fizz Buzz",
+      "slug": "fizz-buzz",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Arrays & Strings",
+      "file_path": "leetcode/Java/412-Fizz-Buzz.java",
+      "code_hash": "cd7312437b133b519e3a5e40732ab4ea5ade3a8b0e10db87eeb8ee05662ce238",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "math",
+        "string",
+        "simulation"
+      ]
     }
   ]
 }
