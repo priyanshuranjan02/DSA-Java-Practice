@@ -9881,6 +9881,24 @@
         "prefix-sum",
         "li-chao-tree"
       ]
+    },
+    {
+      "problem_id": "1961",
+      "title": "Check If String Is A Prefix Of Array",
+      "slug": "check-if-string-is-a-prefix-of-array",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Two Pointers",
+      "file_path": "leetcode/Java/1961-Check-If-String-Is-a-Prefix-of-Array.java",
+      "code_hash": "ce724f9f1924b2153696a536357101349566f298b1706d1d0e5e735a9dbfe43c",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "array",
+        "two-pointers",
+        "string"
+      ]
     }
   ]
 }
