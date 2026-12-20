@@ -9935,6 +9935,24 @@
         "string",
         "simulation"
       ]
+    },
+    {
+      "problem_id": "2104",
+      "title": "Sum Of Subarray Ranges",
+      "slug": "sum-of-subarray-ranges",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Stack & Queue",
+      "file_path": "leetcode/Java/2104-Sum-of-Subarray-Ranges.java",
+      "code_hash": "908d3613ce09bd6c23eb04942140515a1b032702d51e6b1084f4ea36cf9cc0c4",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "array",
+        "stack",
+        "monotonic-stack"
+      ]
     }
   ]
 }
