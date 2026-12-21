@@ -9953,6 +9953,23 @@
         "stack",
         "monotonic-stack"
       ]
+    },
+    {
+      "problem_id": "2060",
+      "title": "Check If An Original String Exists Given Two Encoded Strings",
+      "slug": "check-if-an-original-string-exists-given-two-encoded-strings",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Dynamic Programming",
+      "file_path": "leetcode/Java/2060-Check-if-an-Original-String-Exists-Given-Two-Encoded-Strings.java",
+      "code_hash": "7eeb2721b5153ab71d09b70e469cf6c951875feabf437be9f92659d6fad06137",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "string",
+        "dynamic-programming"
+      ]
     }
   ]
 }
