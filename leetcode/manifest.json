@@ -9970,6 +9970,24 @@
         "string",
         "dynamic-programming"
       ]
+    },
+    {
+      "problem_id": "413",
+      "title": "Arithmetic Slices",
+      "slug": "arithmetic-slices",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Sliding Window",
+      "file_path": "leetcode/Java/413-Arithmetic-Slices.java",
+      "code_hash": "cba456a8da93cd2bd95fef8b7d692f496c3fa3f902c41ddee6bb9a9e608687ca",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "array",
+        "dynamic-programming",
+        "sliding-window"
+      ]
     }
   ]
 }
