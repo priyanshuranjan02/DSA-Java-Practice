@@ -10005,6 +10005,24 @@
         "array",
         "sorting"
       ]
+    },
+    {
+      "problem_id": "415",
+      "title": "Add Strings",
+      "slug": "add-strings",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Arrays & Strings",
+      "file_path": "leetcode/Java/415-Add-Strings.java",
+      "code_hash": "afe719537d5458cc30ecf9aaa9317728d3f35d20f1e56eecb3e207fd8ba2a4de",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "math",
+        "string",
+        "simulation"
+      ]
     }
   ]
 }
