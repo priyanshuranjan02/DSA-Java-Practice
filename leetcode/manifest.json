@@ -9988,6 +9988,23 @@
         "dynamic-programming",
         "sliding-window"
       ]
+    },
+    {
+      "problem_id": "414",
+      "title": "Third Maximum Number",
+      "slug": "third-maximum-number",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Arrays & Strings",
+      "file_path": "leetcode/Java/414-Third-Maximum-Number.java",
+      "code_hash": "7ba3df98ee6c0c85ebd04d38e7fd053ee58922bf6cdb68ee76ab47e77bd744aa",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "array",
+        "sorting"
+      ]
     }
   ]
 }
