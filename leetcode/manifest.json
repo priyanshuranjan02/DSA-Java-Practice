@@ -10023,6 +10023,26 @@
         "string",
         "simulation"
       ]
+    },
+    {
+      "problem_id": "3545",
+      "title": "Minimum Deletions For At Most K Distinct Characters",
+      "slug": "minimum-deletions-for-at-most-k-distinct-characters",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Hashing",
+      "file_path": "leetcode/Java/3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters.java",
+      "code_hash": "65898b933f80860d5c59e15e1b8c9bfd7320d817a7a4bb6483ab4a79d7896714",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "hash-table",
+        "string",
+        "greedy",
+        "sorting",
+        "counting"
+      ]
     }
   ]
 }
