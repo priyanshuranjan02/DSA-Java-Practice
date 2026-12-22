@@ -10043,6 +10043,24 @@
         "sorting",
         "counting"
       ]
+    },
+    {
+      "problem_id": "419",
+      "title": "Battleships In A Board",
+      "slug": "battleships-in-a-board",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Graphs",
+      "file_path": "leetcode/Java/419-Battleships-in-a-Board.java",
+      "code_hash": "2950c92e5b1e7b79baa71a7864cfd3258fc7f19d692681e023270e8e16e085f5",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "array",
+        "depth-first-search",
+        "matrix"
+      ]
     }
   ]
 }
