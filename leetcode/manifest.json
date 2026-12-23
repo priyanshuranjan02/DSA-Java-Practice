@@ -10061,6 +10061,24 @@
         "depth-first-search",
         "matrix"
       ]
+    },
+    {
+      "problem_id": "2262",
+      "title": "Total Appeal Of A String",
+      "slug": "total-appeal-of-a-string",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Hashing",
+      "file_path": "leetcode/Java/2262-Total-Appeal-of-A-String.java",
+      "code_hash": "222563b8010e2431dea461d921d80734c45b5f59ee0c3fb32ebd1dd2a282736a",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "hash-table",
+        "string",
+        "dynamic-programming"
+      ]
     }
   ]
 }
