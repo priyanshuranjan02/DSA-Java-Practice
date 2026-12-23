@@ -10079,6 +10079,25 @@
         "string",
         "dynamic-programming"
       ]
+    },
+    {
+      "problem_id": "421",
+      "title": "Maximum Xor Of Two Numbers In An Array",
+      "slug": "maximum-xor-of-two-numbers-in-an-array",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Hashing",
+      "file_path": "leetcode/Java/421-Maximum-XOR-of-Two-Numbers-in-an-Array.java",
+      "code_hash": "9c7a39521f2ded1d6532beab9c946ce076f5fdcd0542b739a1755ca7b3577bfe",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "array",
+        "hash-table",
+        "bit-manipulation",
+        "trie"
+      ]
     }
   ]
 }
