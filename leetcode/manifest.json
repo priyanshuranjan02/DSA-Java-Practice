@@ -10098,6 +10098,24 @@
         "bit-manipulation",
         "trie"
       ]
+    },
+    {
+      "problem_id": "423",
+      "title": "Reconstruct Original Digits From English",
+      "slug": "reconstruct-original-digits-from-english",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Hashing",
+      "file_path": "leetcode/Java/423-Reconstruct-Original-Digits-from-English.java",
+      "code_hash": "9a08bdc5f19fb293108a2ee1427ac32306de5d6b0d63304081acab99f8a3f5ee",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "hash-table",
+        "math",
+        "string"
+      ]
     }
   ]
 }
