@@ -10134,6 +10134,25 @@
         "string",
         "sliding-window"
       ]
+    },
+    {
+      "problem_id": "427",
+      "title": "Construct Quad Tree",
+      "slug": "construct-quad-tree",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Trees & BST",
+      "file_path": "leetcode/Java/427-Construct-Quad-Tree.java",
+      "code_hash": "9c198cfd4fbd0ce26caf03a938b6fba860b4362b90756f928752edfd3160ad7a",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "array",
+        "divide-and-conquer",
+        "tree",
+        "matrix"
+      ]
     }
   ]
 }
