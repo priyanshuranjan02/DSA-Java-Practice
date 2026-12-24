@@ -10116,6 +10116,24 @@
         "math",
         "string"
       ]
+    },
+    {
+      "problem_id": "424",
+      "title": "Longest Repeating Character Replacement",
+      "slug": "longest-repeating-character-replacement",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Sliding Window",
+      "file_path": "leetcode/Java/424-Longest-Repeating-Character-Replacement.java",
+      "code_hash": "058930135d0d68e73e6124713bf366003e95f63f71b5d6b7e48006f27e469c27",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "hash-table",
+        "string",
+        "sliding-window"
+      ]
     }
   ]
 }
