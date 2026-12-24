@@ -10153,6 +10153,23 @@
         "tree",
         "matrix"
       ]
+    },
+    {
+      "problem_id": "429",
+      "title": "N Ary Tree Level Order Traversal",
+      "slug": "n-ary-tree-level-order-traversal",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Trees & BST",
+      "file_path": "leetcode/Java/429-N-ary-Tree-Level-Order-Traversal.java",
+      "code_hash": "e3d306ecc45087b3a196279eac5f5a16653ba148676ecc0ab08312f969de67ba",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "tree",
+        "breadth-first-search"
+      ]
     }
   ]
 }
