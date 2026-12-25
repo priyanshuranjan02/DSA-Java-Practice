@@ -53,7 +53,7 @@
           rx="14" fill="#222C3D"/>
 
     <text x="75" y="146" class="small">TOTAL PROBLEMS SOLVED</text>
-    <text x="75" y="190" class="metric">509</text>
+    <text x="75" y="190" class="metric">510</text>
 
     <line x1="475" y1="130" x2="475" y2="188"
           stroke="#465165"/>
@@ -62,7 +62,7 @@
     <text x="515" y="180"
           font-family="Arial" font-size="23"
           font-weight="bold" fill="#FBBF24">Medium</text>
-    <text x="515" y="197" class="small">307 solved</text>
+    <text x="515" y="197" class="small">308 solved</text>
 
     <text x="80" y="225" class="small">DIFFICULTY DISTRIBUTION</text>
 
@@ -73,16 +73,16 @@
         </text>
         <rect x="80" y="259" width="740" height="13"
               rx="6.5" fill="#30394A"/>
-        <rect x="80" y="259" width="181.53" height="13"
+        <rect x="80" y="259" width="181.18" height="13"
               rx="6.5" fill="#22C55E"/>
         
         <text x="80" y="307" class="label">Medium</text>
         <text x="820" y="307" text-anchor="end" class="value">
-            307 · 60.3%
+            308 · 60.4%
         </text>
         <rect x="80" y="321" width="740" height="13"
               rx="6.5" fill="#30394A"/>
-        <rect x="80" y="321" width="398.07" height="13"
+        <rect x="80" y="321" width="398.59" height="13"
               rx="6.5" fill="#F59E0B"/>
         
         <text x="80" y="369" class="label">Hard</text>
@@ -91,7 +91,7 @@
         </text>
         <rect x="80" y="383" width="740" height="13"
               rx="6.5" fill="#30394A"/>
-        <rect x="80" y="383" width="80.39" height="13"
+        <rect x="80" y="383" width="80.24" height="13"
               rx="6.5" fill="#F43F5E"/>
         
 
@@ -102,7 +102,7 @@
         Updated automatically via GitHub Actions
     </text>
     <text x="852" y="476" text-anchor="end" class="small">
-        25 Dec 2026 · 06:45 UTC
+        25 Dec 2026 · 06:46 UTC
     </text>
     </svg>
     

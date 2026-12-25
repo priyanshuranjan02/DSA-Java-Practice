@@ -10189,6 +10189,25 @@
         "depth-first-search",
         "breadth-first-search"
       ]
+    },
+    {
+      "problem_id": "433",
+      "title": "Minimum Genetic Mutation",
+      "slug": "minimum-genetic-mutation",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Hashing",
+      "file_path": "leetcode/Java/433-Minimum-Genetic-Mutation.java",
+      "code_hash": "e12ba534ff215affbac80afd1335e6c4eaabdc8b29540ff326ae27e86d1b50b7",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "hash-table",
+        "string",
+        "breadth-first-search",
+        "bidirectional-search"
+      ]
     }
   ]
 }
