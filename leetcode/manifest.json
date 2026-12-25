@@ -10170,6 +10170,25 @@
         "tree",
         "breadth-first-search"
       ]
+    },
+    {
+      "problem_id": "672",
+      "title": "Bulb Switcher Ii",
+      "slug": "bulb-switcher-ii",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Graphs",
+      "file_path": "leetcode/Java/672-Bulb-Switcher-II.java",
+      "code_hash": "1924e345f5fa52b616de63d5813496d956c3b56aafbc3e188c5623fc13c4fcd2",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "math",
+        "bit-manipulation",
+        "depth-first-search",
+        "breadth-first-search"
+      ]
     }
   ]
 }
