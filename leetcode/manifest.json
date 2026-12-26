@@ -10208,6 +10208,25 @@
         "breadth-first-search",
         "bidirectional-search"
       ]
+    },
+    {
+      "problem_id": "3842",
+      "title": "Toggle Light Bulbs",
+      "slug": "toggle-light-bulbs",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Hashing",
+      "file_path": "leetcode/Java/3842-Toggle-Light-Bulbs.java",
+      "code_hash": "cd3ce78da057c3c2e89c44a21703e4f911d1b5d9c08b549191f88ca92de26e0d",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "array",
+        "hash-table",
+        "sorting",
+        "simulation"
+      ]
     }
   ]
 }
