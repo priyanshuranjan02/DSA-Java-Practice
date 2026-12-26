@@ -10227,6 +10227,22 @@
         "sorting",
         "simulation"
       ]
+    },
+    {
+      "problem_id": "434",
+      "title": "Number Of Segments In A String",
+      "slug": "number-of-segments-in-a-string",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Arrays & Strings",
+      "file_path": "leetcode/Java/434-Number-of-Segments-in-a-String.java",
+      "code_hash": "fdefbf5a23ceda9e697e1e7c579001b2aa2e5b321ad011652eeeeaeca378ce8a",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "string"
+      ]
     }
   ]
 }
