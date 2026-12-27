@@ -10243,6 +10243,24 @@
       "topic_tags": [
         "string"
       ]
+    },
+    {
+      "problem_id": "3894",
+      "title": "Traffic Signal Color",
+      "slug": "traffic-signal-color",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Arrays & Strings",
+      "file_path": "leetcode/Java/3894-Traffic-Signal-Color.java",
+      "code_hash": "cd134345df7fc68a57f7b53e57b8e9f6fdf7ca8bdc2f121cb7bb97314af0758b",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "math",
+        "string",
+        "simulation"
+      ]
     }
   ]
 }
