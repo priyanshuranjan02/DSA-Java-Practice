@@ -10261,6 +10261,25 @@
         "string",
         "simulation"
       ]
+    },
+    {
+      "problem_id": "435",
+      "title": "Non Overlapping Intervals",
+      "slug": "non-overlapping-intervals",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Dynamic Programming",
+      "file_path": "leetcode/Java/435-Non-overlapping-Intervals.java",
+      "code_hash": "55e7c0a960f28dea20a69a1bfb26692aa16cf61f018863592a67a090dd926e92",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "array",
+        "dynamic-programming",
+        "greedy",
+        "sorting"
+      ]
     }
   ]
 }
