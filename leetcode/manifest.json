@@ -10280,6 +10280,24 @@
         "greedy",
         "sorting"
       ]
+    },
+    {
+      "problem_id": "436",
+      "title": "Find Right Interval",
+      "slug": "find-right-interval",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Binary Search",
+      "file_path": "leetcode/Java/436-Find-Right-Interval.java",
+      "code_hash": "3b92d633146774df7ae6162a257c8f2cc43fb30a3e2c9b6a7e261f403a9742f5",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "array",
+        "binary-search",
+        "sorting"
+      ]
     }
   ]
 }
