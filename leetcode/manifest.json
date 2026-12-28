@@ -10298,6 +10298,23 @@
         "binary-search",
         "sorting"
       ]
+    },
+    {
+      "problem_id": "3964",
+      "title": "Minimum Lights To Illuminate A Road",
+      "slug": "minimum-lights-to-illuminate-a-road",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Arrays & Strings",
+      "file_path": "leetcode/Java/3964-Minimum-Lights-to-Illuminate-a-Road.java",
+      "code_hash": "49951c0c8003a3500fd73a5932be81a93f9f48c65a02e8d7492beccfa6cc3ca6",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "array",
+        "prefix-sum"
+      ]
     }
   ]
 }
