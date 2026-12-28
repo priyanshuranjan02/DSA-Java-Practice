@@ -10333,6 +10333,24 @@
         "depth-first-search",
         "binary-tree"
       ]
+    },
+    {
+      "problem_id": "438",
+      "title": "Find All Anagrams In A String",
+      "slug": "find-all-anagrams-in-a-string",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Sliding Window",
+      "file_path": "leetcode/Java/438-Find-All-Anagrams-in-a-String.java",
+      "code_hash": "e038d785d942bbf4fa40a3e0cff40e9201ef2ca92d298b968f49308708544c12",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "hash-table",
+        "string",
+        "sliding-window"
+      ]
     }
   ]
 }
