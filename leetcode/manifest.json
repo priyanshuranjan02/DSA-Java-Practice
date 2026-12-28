@@ -10315,6 +10315,24 @@
         "array",
         "prefix-sum"
       ]
+    },
+    {
+      "problem_id": "437",
+      "title": "Path Sum Iii",
+      "slug": "path-sum-iii",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Trees & BST",
+      "file_path": "leetcode/Java/437-Path-Sum-III.java",
+      "code_hash": "057ec798c99396ad6f2a1191090c4a7949d9e81b0d0aa2c5000c285de7070acc",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "tree",
+        "depth-first-search",
+        "binary-tree"
+      ]
     }
   ]
 }
