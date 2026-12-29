@@ -10351,6 +10351,27 @@
         "string",
         "sliding-window"
       ]
+    },
+    {
+      "problem_id": "3530",
+      "title": "Maximum Profit From Valid Topological Order In Dag",
+      "slug": "maximum-profit-from-valid-topological-order-in-dag",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Graphs",
+      "file_path": "leetcode/Java/3530-Maximum-Profit-from-Valid-Topological-Order-in-DAG.java",
+      "code_hash": "a2f7f54b09f319f4ec5d7f5ac50ed3ff36e3dfd6cd00bbeaf82845102ed5f387",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "array",
+        "dynamic-programming",
+        "bit-manipulation",
+        "graph",
+        "topological-sort",
+        "bitmask"
+      ]
     }
   ]
 }
