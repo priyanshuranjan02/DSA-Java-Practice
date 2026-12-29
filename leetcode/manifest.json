@@ -10372,6 +10372,23 @@
         "topological-sort",
         "bitmask"
       ]
+    },
+    {
+      "problem_id": "441",
+      "title": "Arranging Coins",
+      "slug": "arranging-coins",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Binary Search",
+      "file_path": "leetcode/Java/441-Arranging-Coins.java",
+      "code_hash": "2491cbe8d1b9819218b76ff53505852326ae131c35d15ab54efdc26aee4d10a1",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "math",
+        "binary-search"
+      ]
     }
   ]
 }
