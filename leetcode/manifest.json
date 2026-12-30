@@ -10389,6 +10389,43 @@
         "math",
         "binary-search"
       ]
+    },
+    {
+      "problem_id": "2053",
+      "title": "Kth Distinct String In An Array",
+      "slug": "kth-distinct-string-in-an-array",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Hashing",
+      "file_path": "leetcode/Java/2053-Kth-Distinct-String-in-an-Array.java",
+      "code_hash": "a43c43388b803139ba090aa7d5a6b156205f0d1bd6533f5da1130489ccecd674",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "array",
+        "hash-table",
+        "string",
+        "counting"
+      ]
+    },
+    {
+      "problem_id": "442",
+      "title": "Find All Duplicates In An Array",
+      "slug": "find-all-duplicates-in-an-array",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Hashing",
+      "file_path": "leetcode/Java/442-Find-All-Duplicates-in-an-Array.java",
+      "code_hash": "bae3334490dc275b8ac21ca43beb1950dadb067c36cc32aaa6cd9ece55e5c3ee",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "array",
+        "hash-table",
+        "sorting"
+      ]
     }
   ]
 }
