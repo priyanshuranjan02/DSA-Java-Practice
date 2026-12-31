@@ -10442,6 +10442,23 @@
       "topic_tags": [
         "graph"
       ]
+    },
+    {
+      "problem_id": "443",
+      "title": "String Compression",
+      "slug": "string-compression",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Two Pointers",
+      "file_path": "leetcode/Java/443-String-Compression.java",
+      "code_hash": "dec86f583c53b8b3c426c2526af0864813434fa76540e0cc3bc54c5c88f873e2",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "two-pointers",
+        "string"
+      ]
     }
   ]
 }
