@@ -10459,6 +10459,24 @@
         "two-pointers",
         "string"
       ]
+    },
+    {
+      "problem_id": "445",
+      "title": "Add Two Numbers Ii",
+      "slug": "add-two-numbers-ii",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Stack & Queue",
+      "file_path": "leetcode/Java/445-Add-Two-Numbers-II.java",
+      "code_hash": "704296dd38910c18aa47e53e58fff403748b1731a989f7a0e2c21f7cec6fb517",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "linked-list",
+        "math",
+        "stack"
+      ]
     }
   ]
 }
