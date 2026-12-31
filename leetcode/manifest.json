@@ -10426,6 +10426,22 @@
         "hash-table",
         "sorting"
       ]
+    },
+    {
+      "problem_id": "1791",
+      "title": "Find Center Of Star Graph",
+      "slug": "find-center-of-star-graph",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Graphs",
+      "file_path": "leetcode/Java/1791-Find-Center-of-Star-Graph.java",
+      "code_hash": "833b192a640346be42a2195c2ca09d8038e223f78bc7fce386a5fad23cf89ec9",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "graph"
+      ]
     }
   ]
 }

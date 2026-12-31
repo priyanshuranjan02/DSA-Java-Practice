@@ -53,7 +53,7 @@
           rx="14" fill="#222C3D"/>
 
     <text x="75" y="146" class="small">TOTAL PROBLEMS SOLVED</text>
-    <text x="75" y="190" class="metric">522</text>
+    <text x="75" y="190" class="metric">523</text>
 
     <line x1="475" y1="130" x2="475" y2="188"
           stroke="#465165"/>
@@ -69,29 +69,29 @@
     
         <text x="80" y="245" class="label">Easy</text>
         <text x="820" y="245" text-anchor="end" class="value">
-            145 · 27.8%
+            146 · 27.9%
         </text>
         <rect x="80" y="259" width="740" height="13"
               rx="6.5" fill="#30394A"/>
-        <rect x="80" y="259" width="183.33" height="13"
+        <rect x="80" y="259" width="184.24" height="13"
               rx="6.5" fill="#22C55E"/>
         
         <text x="80" y="307" class="label">Medium</text>
         <text x="820" y="307" text-anchor="end" class="value">
-            314 · 60.2%
+            314 · 60.0%
         </text>
         <rect x="80" y="321" width="740" height="13"
               rx="6.5" fill="#30394A"/>
-        <rect x="80" y="321" width="397.01" height="13"
+        <rect x="80" y="321" width="396.25" height="13"
               rx="6.5" fill="#F59E0B"/>
         
         <text x="80" y="369" class="label">Hard</text>
         <text x="820" y="369" text-anchor="end" class="value">
-            63 · 12.1%
+            63 · 12.0%
         </text>
         <rect x="80" y="383" width="740" height="13"
               rx="6.5" fill="#30394A"/>
-        <rect x="80" y="383" width="79.66" height="13"
+        <rect x="80" y="383" width="79.50" height="13"
               rx="6.5" fill="#F43F5E"/>
         
 
@@ -102,7 +102,7 @@
         Updated automatically via GitHub Actions
     </text>
     <text x="852" y="476" text-anchor="end" class="small">
-        31 Dec 2026 · 04:40 UTC
+        31 Dec 2026 · 09:49 UTC
     </text>
     </svg>
     
