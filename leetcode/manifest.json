@@ -10495,6 +10495,23 @@
         "hash-table",
         "math"
       ]
+    },
+    {
+      "problem_id": "448",
+      "title": "Find All Numbers Disappeared In An Array",
+      "slug": "find-all-numbers-disappeared-in-an-array",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Hashing",
+      "file_path": "leetcode/Java/448-Find-All-Numbers-Disappeared-in-an-Array.java",
+      "code_hash": "a11ecd2d3c90da1094dedfcb2e044dcd2c9723516148244ae3b6af63a90b9b67",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "array",
+        "hash-table"
+      ]
     }
   ]
 }
