@@ -10477,6 +10477,24 @@
         "math",
         "stack"
       ]
+    },
+    {
+      "problem_id": "447",
+      "title": "Number Of Boomerangs",
+      "slug": "number-of-boomerangs",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Hashing",
+      "file_path": "leetcode/Java/447-Number-of-Boomerangs.java",
+      "code_hash": "2de06b109160c0bd7d5bbec458c58f3fa499f67f60c1cb8cd2c93c90b09b679a",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "array",
+        "hash-table",
+        "math"
+      ]
     }
   ]
 }
