@@ -10512,6 +10512,28 @@
         "array",
         "hash-table"
       ]
+    },
+    {
+      "problem_id": "449",
+      "title": "Serialize And Deserialize Bst",
+      "slug": "serialize-and-deserialize-bst",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Trees & BST",
+      "file_path": "leetcode/Java/449-Serialize-and-Deserialize-BST.java",
+      "code_hash": "91cd3c969908a1c927ffec40dbb4b9382e7b0b50b8ec68bffe865f5d1b913a41",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "string",
+        "tree",
+        "depth-first-search",
+        "breadth-first-search",
+        "design",
+        "binary-search-tree",
+        "binary-tree"
+      ]
     }
   ]
 }
