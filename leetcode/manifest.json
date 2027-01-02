@@ -10534,6 +10534,23 @@
         "binary-search-tree",
         "binary-tree"
       ]
+    },
+    {
+      "problem_id": "1796",
+      "title": "Second Largest Digit In A String",
+      "slug": "second-largest-digit-in-a-string",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Hashing",
+      "file_path": "leetcode/Java/1796-Second-Largest-Digit-in-a-String.java",
+      "code_hash": "02c2a47ecfea47bb64411159221d4195451ca5b6c11eca823556f99d1123b548",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "hash-table",
+        "string"
+      ]
     }
   ]
 }
