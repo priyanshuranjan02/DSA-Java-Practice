@@ -10551,6 +10551,24 @@
         "hash-table",
         "string"
       ]
+    },
+    {
+      "problem_id": "450",
+      "title": "Delete Node In A Bst",
+      "slug": "delete-node-in-a-bst",
+      "submission_id": "",
+      "language": "java",
+      "submission_timestamp": "",
+      "category": "Trees & BST",
+      "file_path": "leetcode/Java/450-Delete-Node-in-a-BST.java",
+      "code_hash": "76557a45ef568dfe22dcf6f8ff3c5f36dac820206981af56d9626ee8899f9a52",
+      "retrieval_status": "tracked_by_repository_sync",
+      "detail": "Automatically registered from a LeetPush directory. Topic metadata retrieved from LeetCode GraphQL.",
+      "topic_tags": [
+        "tree",
+        "binary-search-tree",
+        "binary-tree"
+      ]
     }
   ]
 }
